@@ -42590,7 +42590,7 @@
       "estimateHigh": 5000,
       "currency": "GBP",
       "lotUrl": "https://www.christies.com/s/post-war-present-online/william-eggleston-b-1939-301/315084?ldp_breadcrumb=back",
-      "imageUrl": "https://www.christies.com/img/LotImages/2026/CKS/2026_CKS_24577_0301_000(william_eggleston_untitled_2005045539).jpg?mode=max",
+      "imageUrl": "https://www.christies.com/img/LotImages/2026/CKS/2026_CKS_24577_0301_000(william_eggleston_untitled_2005_d6594245045539).jpg?mode=max",
       "result": {
         "id": "res-chr-summer-2026-jul-online-3974-301",
         "lotId": "chr-summer-2026-jul-online-3974-301",
@@ -48339,10 +48339,10 @@
       "result": {
         "id": "res-chr-summer-2026-sep-hk-21c-day-30854-221",
         "lotId": "chr-summer-2026-sep-hk-21c-day-30854-221",
-        "hammerPrice": 3250794,
-        "premiumPrice": 4096000,
+        "hammerPrice": 3047619,
+        "premiumPrice": 3840000,
         "currency": "HKD",
-        "usdEquivalent": 524288,
+        "usdEquivalent": 491520,
         "sold": true,
         "saleDate": "2026-09-30"
       }
