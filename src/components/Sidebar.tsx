@@ -7,6 +7,7 @@ import { auctionSeasons } from '@/lib/auction-seasons';
 
 const primaryNavigation = [
   { href: '/', label: '피드', shortLabel: '피드', mark: '●' },
+  { href: '/timeline', label: '타임라인', shortLabel: '타임라인', mark: '↓' },
   { href: '/spotlight', label: '스포트라이트', shortLabel: '작가', mark: 'S' },
   { href: '/calendar', label: '캘린더', shortLabel: '일정', mark: '□' },
 ];
@@ -94,7 +95,7 @@ export default function Sidebar() {
         </div>
       </header>
 
-      <nav className="mobile-bottom-safe fixed inset-x-0 bottom-0 z-50 grid grid-cols-4 border-t border-border/80 bg-surface/95 px-2 pt-1.5 backdrop-blur-xl md:hidden" aria-label="모바일 주요 메뉴">
+      <nav className="mobile-bottom-safe fixed inset-x-0 bottom-0 z-50 grid grid-cols-5 border-t border-border/80 bg-surface/95 px-2 pt-1.5 backdrop-blur-xl md:hidden" aria-label="모바일 주요 메뉴">
         {primaryNavigation.map(item => (
           <Link key={item.href} href={item.href} className={`flex min-h-14 flex-col items-center justify-center gap-1 rounded-xl text-[11px] font-semibold ${isActive(item.href) ? 'text-accent' : 'text-muted'}`}>
             <span className={`grid h-5 min-w-5 place-items-center rounded-md px-1 text-[10px] font-black ${isActive(item.href) ? 'bg-accent text-white' : 'bg-surface-hover text-text-secondary'}`}>{item.mark}</span>
