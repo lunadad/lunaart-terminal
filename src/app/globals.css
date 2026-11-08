@@ -1,25 +1,9 @@
 @import "tailwindcss";
 
 @font-face {
-  font-family: "Freesentation";
-  src: url("/fonts/Freesentation-Regular.woff2") format("woff2");
-  font-weight: 100 500;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Freesentation";
-  src: url("/fonts/Freesentation-SemiBold.woff2") format("woff2");
-  font-weight: 600;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Freesentation";
-  src: url("/fonts/Freesentation-Bold.woff2") format("woff2");
-  font-weight: 700 900;
+  font-family: "Pretendard Variable";
+  src: url("/fonts/PretendardVariable.woff2") format("woff2-variations");
+  font-weight: 45 920;
   font-style: normal;
   font-display: swap;
 }
@@ -41,9 +25,9 @@
   --color-purple: var(--th-purple);
   --color-muted: var(--th-muted);
   --color-text-secondary: var(--th-text-secondary);
-  --font-sans: "Freesentation", system-ui, sans-serif;
-  --font-mono: "Freesentation", system-ui, sans-serif;
-  --font-serif: "Freesentation", system-ui, sans-serif;
+  --font-sans: "Pretendard Variable", system-ui, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-serif: "Pretendard Variable", system-ui, sans-serif;
 }
 
 /* ── Dark theme (default) ── */
@@ -95,7 +79,7 @@
 body {
   background: var(--th-background);
   color: var(--th-foreground);
-  font-family: "Freesentation", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  font-family: "Pretendard Variable", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
   text-rendering: optimizeLegibility;
   font-kerning: normal;
   font-feature-settings: "kern" 1, "liga" 1, "calt" 1;
@@ -108,7 +92,7 @@ body {
 }
 
 .editorial-display {
-  font-family: "Freesentation", sans-serif;
+  font-family: "Pretendard Variable", sans-serif;
   font-size: clamp(2rem, 4vw, 3.5rem);
   line-height: 1.05;
   letter-spacing: -0.035em;
@@ -116,19 +100,19 @@ body {
 }
 
 .display-serif {
-  font-family: "Freesentation", sans-serif;
+  font-family: "Pretendard Variable", sans-serif;
   font-weight: 700;
   letter-spacing: -0.025em;
 }
 
 .editorial-serif {
-  font-family: "Freesentation", sans-serif;
+  font-family: "Pretendard Variable", sans-serif;
   font-weight: 700;
   letter-spacing: -0.025em;
 }
 
 .editorial-italic {
-  font-family: "Freesentation", sans-serif;
+  font-family: "Pretendard Variable", sans-serif;
   font-style: italic;
   font-weight: 450;
   letter-spacing: -0.015em;
@@ -216,8 +200,4 @@ h1, h2, h3 { text-wrap: balance; }
     transition-duration: 0.01ms !important;
     animation-duration: 0.01ms !important;
   }
-}
-
-.font-mono {
-  font-variant-numeric: tabular-nums;
 }
