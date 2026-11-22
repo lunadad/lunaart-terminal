@@ -162,6 +162,77 @@ const CHRISTIES_SALES = [
     category: 'Contemporary',
     currency: 'EUR',
     url: 'https://www.christies.com/en/auction/auction-31251',
+  },  {
+    key: 'nov-sha-2021-evening',
+    name: '20th/21st Century Evening Sale',
+    date: '2026-11-13',
+    city: 'Shanghai',
+    category: 'Contemporary',
+    currency: 'CNY',
+    url: 'https://www.christies.com/en/auction/auction-31226',
+  },
+  {
+    key: 'nov-paris-therond-evening',
+    name: 'Collection Roger Therond, une passion française – Evening Sale',
+    date: '2026-11-13',
+    city: 'Paris',
+    category: 'Modern',
+    currency: 'EUR',
+    url: 'https://www.christies.com/en/auction/auction-31345',
+  },
+  {
+    key: 'nov-paris-therond-day',
+    name: 'Collection Roger Therond, une passion française – Day Sale',
+    date: '2026-11-14',
+    city: 'Paris',
+    category: 'Modern',
+    currency: 'EUR',
+    url: 'https://www.christies.com/en/auction/auction-31346',
+  },
+  {
+    key: 'nov-ny-20c-evening',
+    name: '20th Century Evening Sale',
+    date: '2026-11-17',
+    city: 'New York',
+    category: 'Modern',
+    currency: 'USD',
+    url: 'https://www.christies.com/en/auction/auction-31035',
+  },
+  {
+    key: 'nov-ny-impmod-wop',
+    name: 'Impressionist and Modern Works on Paper Sale',
+    date: '2026-11-18',
+    city: 'New York',
+    category: 'Impressionist',
+    currency: 'USD',
+    url: 'https://www.christies.com/en/auction/auction-31151',
+  },
+  {
+    key: 'nov-ny-impmod-day',
+    name: 'Impressionist and Modern Art Day Sale',
+    date: '2026-11-18',
+    city: 'New York',
+    category: 'Impressionist',
+    currency: 'USD',
+    url: 'https://www.christies.com/en/auction/auction-31152',
+  },
+  {
+    key: 'nov-ny-21c-evening',
+    name: '21st Century Evening Sale',
+    date: '2026-11-19',
+    city: 'New York',
+    category: 'Contemporary',
+    currency: 'USD',
+    url: 'https://www.christies.com/en/auction/auction-31150',
+  },
+  {
+    key: 'nov-ny-postwar-day',
+    name: 'Post-War and Contemporary Art Day Sale',
+    date: '2026-11-20',
+    city: 'New York',
+    category: 'Contemporary',
+    currency: 'USD',
+    url: 'https://www.christies.com/en/auction/auction-31037',
   },
 ];
 
@@ -185,7 +256,7 @@ const SOTHEBYS_SALES = [
 ];
 
 const DATASET_PREFIX = 'chr-summer-2026-';
-const FX_TO_USD = { EUR: 1.08, GBP: 1.27, USD: 1, HKD: 0.128 };
+const FX_TO_USD = { EUR: 1.08, GBP: 1.27, USD: 1, HKD: 0.128, CNY: 0.14 };
 const HEADERS = {
   Accept: 'application/json,text/html;q=0.9,*/*;q=0.8',
   'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36',
