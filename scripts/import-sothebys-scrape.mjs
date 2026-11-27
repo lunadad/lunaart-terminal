@@ -18,6 +18,8 @@ const SALES = {
   'jun-lon-mc-evening': { name: 'Modern & Contemporary Evening Auction', city: 'London', date: '2026-06-24', category: 'Contemporary', currency: 'GBP' },
   'jun-lon-contemporary-day': { name: 'Contemporary Day Auction', city: 'London', date: '2026-06-25', category: 'Contemporary', currency: 'GBP' },
   'jun-lon-modern-day': { name: 'Modern Day Auction', city: 'London', date: '2026-06-25', category: 'Modern', currency: 'GBP' },
+  'nov-mil-mc': { name: 'Modern & Contemporary Art', city: 'Milan', date: '2026-11-25', category: 'Contemporary', currency: 'EUR' },
+  'nov-hk-discoveries': { name: 'Modern & Contemporary Discoveries', city: 'Hong Kong', date: '2026-11-24', category: 'Contemporary', currency: 'HKD' },
   'jun-lon-lewis': { name: 'Masterpieces from the Lewis Collection', city: 'London', date: '2026-06-24', category: 'Impressionist', currency: 'GBP' },
 };
 
@@ -47,7 +49,7 @@ for (const [key, sale] of Object.entries(SALES)) {
     const head = parts[0].match(/^(\d+)\.\s*(.*)$/);
     if (!head) continue;
     const lotNumber = Number(head[1]);
-    const artistName = head[2];
+    const artistName = head[2].replace(/\s*[\u3400-\u9fff\uff00-\uffef].*$/, '').trim() || head[2]; // drop appended CJK names
     const title = parts[1] || 'Untitled';
     const est = card.text.match(/([\d,]+)\s*-\s*([\d,]+)\s*([A-Z]{3})/);
     const soldMatch = card.text.match(/LOT SOLD:\s*\|\s*([\d,]+)\s*([A-Z]{3})/);
